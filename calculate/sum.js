@@ -1,5 +1,7 @@
 // Module protects their variables and functions from leaking
 
+require("../xyz");
+
 z = "Hello World";
 
 var x = "Hello World";
